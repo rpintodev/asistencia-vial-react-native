@@ -10,6 +10,8 @@ import eyecross from "@/assets/icons/eyecross.png";
 import google from "@/assets/icons/google.png";
 import home from "@/assets/icons/home.png";
 import list from "@/assets/icons/list.png";
+import phone from "@/assets/icons/phone.png";
+import user from "@/assets/icons/user.png";
 import lock from "@/assets/icons/lock.png";
 import map from "@/assets/icons/map.png";
 import marker from "@/assets/icons/marker.png";
@@ -31,6 +33,7 @@ import onboarding1 from "@/assets/images/onboarding1.png";
 import onboarding2 from "@/assets/images/onboarding2.png";
 import onboarding3 from "@/assets/images/onboarding3.png";
 import signUpCar from "@/assets/images/login.png";
+import plus from "@/assets/icons/plus.png";
 
 export const images = {
     onboarding1,
@@ -44,6 +47,9 @@ export const images = {
 };
 
 export const icons = {
+    plus,
+    user,
+    phone,
     arrowDown,
     arrowUp,
     backArrow,

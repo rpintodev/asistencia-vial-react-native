@@ -15,7 +15,7 @@ const CarSelect = () => {
     return(
         <SafeAreaView className="flex-1 bg-white">
             <View className="w-full flex-row justify-start p-5">
-                <TouchableOpacity onPress={()=>{router.replace("/(auth)/sign-up")}}>
+                <TouchableOpacity onPress={()=>{router.replace("/(auth)/sign-in")}}>
                     <Image
                         source={icons.out}
                         className="w-6 h-6"
